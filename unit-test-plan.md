@@ -51,3 +51,17 @@
 - it should return 6 when the provided array is [2, 5, 11]
 - it should return 5 when the provided array is [6, 0, 9]
 - it should return null when the provided array is empty []
+
+### describe smallest
+
+- it should return 2 when values are [2, 6, 8]
+- it should return -5 when values are [5, 0, -5]
+- it should return null when the provided array is empty []
+
+### describe largest
+
+- it should return 8 when values are [2, 6, 8]
+- it should return 5 when values are [5, 0, -5]
+- it should return null when the provided array is empty []
+
+###
