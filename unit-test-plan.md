@@ -18,6 +18,10 @@
 
 ### describe min
 
-- it should return 1 when taking 4 and 1
-- it should return -5 when taking 5 and -5
-- it should return 0.25 when taking 25 and 0.25
+- it should return 1 when values are 4 and 1
+- it should return -5 when values are 5 and -5
+- it should return 0.25 when values are 25 and 0.25
+
+### describe max 
+
+-  
