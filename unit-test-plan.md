@@ -27,3 +27,27 @@
 -  it should return 10 when values are 4 and 10
 - it should return -5 when values are -55 and -5
 - it should return 0.25 when values are 0.025 and 0.25
+
+### describe head 
+
+- it should return null when the provided array is empty []
+- it should return 1 when the provided array is [1, 2, 3]
+- it should return 'oh' when the provided array is ['oh', 'hello']
+
+### describe mid 
+
+- it should return 6 when the provided array is [3, 6, 8]
+- it should return  [“paul”, “george”] when the provided array is [“john”, “paul”, “george”, “ringo”]
+-  it should return [7, 5] when the provided array is [7, 5]
+
+### describe total
+
+- it should return 0 when the provided array is empty []
+- it should return 12 when provided array is [2, 4, 6]
+- it should return 7 when provided array is [5, 8, -6]
+
+### describe  average
+
+- it should return 6 when the provided array is [2, 5, 11]
+- it should return 5 when the provided array is [6, 0, 9]
+- it should return null when the provided array is empty []
