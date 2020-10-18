@@ -24,4 +24,6 @@
 
 ### describe max 
 
--  
+-  it should return 10 when values are 4 and 10
+- it should return -5 when values are -55 and -5
+- it should return 0.25 when values are 0.025 and 0.25
