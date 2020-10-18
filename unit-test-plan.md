@@ -64,4 +64,8 @@
 - it should return 5 when values are [5, 0, -5]
 - it should return null when the provided array is empty []
 
-###
+### describe merge
+
+- it should return [4, -9, 7, 0] when provided arrays are [4, 7] and [-9, 0]
+- it should return [1, 0, 1, 0] when provided arrays are [1, 1] and [0, 0]
+- it should return [0, 1] when the provided arrays are [] and [0, 1]
