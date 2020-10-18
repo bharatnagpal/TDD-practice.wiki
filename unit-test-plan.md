@@ -9,3 +9,13 @@
 - it should return null when the provided array is empty []
 - it should return 3 when the provided array is [1, 2, 3]
 - it should return 'hello' when the provided array is ['hello']
+
+### Describe product
+
+- it should return 6 when multiplying 2 and 3
+- it should return -10 when multiplying 5 and -2
+- it should return 0.01 when multiplying 0.1 and 0.1
+
+### describe min
+
+-
